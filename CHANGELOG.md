@@ -4,6 +4,33 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.1.13](https://github.com/sorinirimies/tui-nuances/compare/v0.1.12...v0.1.13) — 2026-12-08
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-08 ([`97de65f`](https://github.com/sorinirimies/tui-nuances/commit/97de65f73fb94a4308430125756b130b5dad8935))
+- Nightly cargo update 2026-12-07 ([`d6726e2`](https://github.com/sorinirimies/tui-nuances/commit/d6726e2ef8ce124a2cd556ac2d8ba0b56f67be4d))
+- Nightly cargo update 2026-12-06 ([`a825557`](https://github.com/sorinirimies/tui-nuances/commit/a825557bbb387241f7a45dbad5c6df62ad316f66))
+- Nightly cargo update 2026-12-05 ([`1ffcb87`](https://github.com/sorinirimies/tui-nuances/commit/1ffcb87c2680ff2c07b6f289df7ecefe8e4b8309))
+- Nightly cargo update 2026-12-03 ([`8ec158d`](https://github.com/sorinirimies/tui-nuances/commit/8ec158debe11ac681b82bd75ff794bcd0182c7d5))
+- Nightly cargo update 2026-12-01 ([`4d0b8cb`](https://github.com/sorinirimies/tui-nuances/commit/4d0b8cbbc865cf9687072b85b2a151bda6b68a66))
+- Nightly cargo update 2026-11-27 ([`ec786d7`](https://github.com/sorinirimies/tui-nuances/commit/ec786d787f2e3972458b05beac5d584d3b53fa06))
+- Nightly cargo update 2026-11-26 ([`6f1ce08`](https://github.com/sorinirimies/tui-nuances/commit/6f1ce08c49add69092418666803532fc278ef1af))
+
+### 📦 Build
+
+- Add gitea-microlab remote to justfile and remotes script ([`0dbdfe6`](https://github.com/sorinirimies/tui-nuances/commit/0dbdfe6cef46bce333ea28b7bbe46d2d95d96510))
+
+### 🔄 CI and release
+
+- Mirror to Codeberg from a nu script (forced), add codeberg remote to justfile and remotes ([`71c7103`](https://github.com/sorinirimies/tui-nuances/commit/71c7103e4236ff60d1683a183beeab472e210419))
+- Cancel superseded runs (concurrency group) ([`b8691a3`](https://github.com/sorinirimies/tui-nuances/commit/b8691a3f0cb031a04528cb7fffdc0d2acd99ca40))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`420294e`](https://github.com/sorinirimies/tui-nuances/commit/420294e40167d09f14fd248a8eb62b1e10f188a2))
+- Mirror the default branch and tags to Codeberg ([`aeb6bba`](https://github.com/sorinirimies/tui-nuances/commit/aeb6bbafc4200aecc7af86057e46a298f2d2456f))
+- Run macOS nightly in macos.yml, not on every push ([`fc0f1b0`](https://github.com/sorinirimies/tui-nuances/commit/fc0f1b015fa3797d479429526dcf0262ed76b80d))
+- Move the nightly failure notice into scripts/ci/notify_failure.nu ([`3f84f37`](https://github.com/sorinirimies/tui-nuances/commit/3f84f379f9f63f925120bb15a2822b28275d8092))
+- Open an issue when the nightly fails; fix header comment ([`d40749a`](https://github.com/sorinirimies/tui-nuances/commit/d40749ac51b0f735d9cf1750fd2d499b0d819d05))
+
 ## [0.1.12](https://github.com/sorinirimies/tui-nuances/compare/v0.1.11...v0.1.12) — 2026-11-24
 
 ### ✨ Features
