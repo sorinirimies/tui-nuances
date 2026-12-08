@@ -218,6 +218,10 @@ release-gitea-starscream version: (bump version)
 release-gitea-microlab version: (bump version)
     git push --follow-tags gitea-microlab (git branch --show-current)
 
+# Bump, tag and push to Codeberg only
+release-codeberg version: (bump version)
+    git push --follow-tags codeberg (git branch --show-current)
+
 # First release, pushed to every remote
 release-initial-all: _check-git-cliff check-all
     nu scripts/release_initial.nu
@@ -250,6 +254,10 @@ push-gitea-starscream:
 push-gitea-microlab:
     git push gitea-microlab (git branch --show-current)
 
+# Push the current branch to Codeberg
+push-codeberg:
+    git push codeberg (git branch --show-current)
+
 # Push all tags to GitHub
 push-tags:
     git push origin --tags
@@ -277,6 +285,10 @@ pull-gitea-starscream:
 pull-gitea-microlab:
     git pull gitea-microlab (git branch --show-current)
 
+# Pull the current branch from Codeberg
+pull-codeberg:
+    git pull codeberg (git branch --show-current)
+
 # Pull the current branch from every remote (continues on failure)
 pull-all:
     nu scripts/remotes.nu pull
@@ -290,6 +302,11 @@ sync-gitea-starscream:
 sync-gitea-microlab:
     git push gitea-microlab (git branch --show-current) --force
     git push gitea-microlab --tags --force
+
+# Force-sync Codeberg with this checkout (branch + tags)
+sync-codeberg:
+    git push codeberg (git branch --show-current) --force
+    git push codeberg --tags --force
 
 # Add the missing remotes
 setup-remotes:

@@ -8,6 +8,7 @@ use ../ci/deps_update.nu [present commit_message]
 use ../ci/deps_update.nu [pins pins_changed next_patch upgrade_message]
 use ../ci/publish_crate.nu [already_published]
 use ../ci/gitea_release.nu [release_payload]
+use ../ci/mirror_codeberg.nu [basic_auth push_args]
 use ../ci/auto_merge.nu [decide checks_green sweep_action]
 use ../ci/actions_update.nu [uses major_of bump PINNED]
 
@@ -112,6 +113,14 @@ def "test actions_update: pinned actions never move" [] {
 def "test actions_update: v1 does not touch v10" [] {
     let out = bump "- uses: a/b@v1\n- uses: a/b@v10\n" { "a/b": 2 }
     assert equal $out "- uses: a/b@v2\n- uses: a/b@v10\n"
+}
+
+def "test mirror: basic auth and the forced push to codeberg" [] {
+    assert equal (basic_auth "u" "t") ("u:t" | encode base64)
+    let a = push_args "B" "o/r" "main"
+    assert ("--force" in $a) "mirror push is forced"
+    assert ("https://codeberg.org/o/r.git" in $a)
+    assert ("--tags" in $a)
 }
 
 def main [] { run-tests }
