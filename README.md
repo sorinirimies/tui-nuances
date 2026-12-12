@@ -4,7 +4,7 @@
 [![docs.rs](https://docs.rs/tui-nuances/badge.svg)](https://docs.rs/tui-nuances)
 [![tui-nuances installs](https://img.shields.io/crates/d/tui-nuances?label=tui-nuances%20installs&logo=rust&color=orange)](https://crates.io/crates/tui-nuances)
 [![CI](https://github.com/sorinirimies/tui-nuances/actions/workflows/ci.yml/badge.svg)](https://github.com/sorinirimies/tui-nuances/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE)
 [![Audit](https://github.com/sorinirimies/tui-nuances/actions/workflows/security.yml/badge.svg)](https://github.com/sorinirimies/tui-nuances/actions/workflows/security.yml)
 [![Fuzz](https://github.com/sorinirimies/tui-nuances/actions/workflows/fuzz.yml/badge.svg)](https://github.com/sorinirimies/tui-nuances/actions/workflows/fuzz.yml)
 
@@ -139,4 +139,4 @@ just check-all   # cargo test --all-features + nushell script tests
 just fuzz-list # needs nightly + cargo-fuzz
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [MIT](LICENSE).
+See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under [MIT](LICENSE) or [Apache-2.0](LICENSE-APACHE).
